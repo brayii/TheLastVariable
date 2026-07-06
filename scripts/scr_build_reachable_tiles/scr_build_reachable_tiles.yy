@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_build_reachable_tiles",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_build_reachable_tiles",
+  "parent":{
+    "name":"Hex",
+    "path":"folders/Scripts/Hex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

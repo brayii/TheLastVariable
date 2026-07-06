@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_reachable_has",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_reachable_has",
+  "parent":{
+    "name":"Hex",
+    "path":"folders/Scripts/Hex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_pixel_to_hex",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_pixel_to_hex",
+  "parent":{
+    "name":"Hex",
+    "path":"folders/Scripts/Hex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

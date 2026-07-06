@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_get_move_cost",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_get_move_cost",
+  "parent":{
+    "name":"Units",
+    "path":"folders/Scripts/Units.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

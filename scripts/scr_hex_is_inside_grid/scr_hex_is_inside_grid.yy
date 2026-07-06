@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_hex_is_inside_grid",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_hex_is_inside_grid",
+  "parent":{
+    "name":"Hex",
+    "path":"folders/Scripts/Hex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

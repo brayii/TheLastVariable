@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_draw_hex",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_draw_hex",
+  "parent":{
+    "name":"Hex",
+    "path":"folders/Scripts/Hex.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

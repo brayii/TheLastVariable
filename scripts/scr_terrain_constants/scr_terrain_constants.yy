@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_terrain_constants",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_terrain_constants",
+  "parent":{
+    "name":"Terrain",
+    "path":"folders/Scripts/Terrain.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_check_capture_objective",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_check_capture_objective",
+  "parent":{
+    "name":"Objectives",
+    "path":"folders/Scripts/Objectives.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

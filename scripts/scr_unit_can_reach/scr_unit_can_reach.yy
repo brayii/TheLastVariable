@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_unit_can_reach",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_unit_can_reach",
+  "parent":{
+    "name":"Units",
+    "path":"folders/Scripts/Units.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

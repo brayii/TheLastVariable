@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_enemy_move_to_last_seen_position",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_enemy_move_to_last_seen_position",
+  "parent":{
+    "name":"AI",
+    "path":"folders/Scripts/AI.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
