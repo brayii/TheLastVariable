@@ -1,3 +1,9 @@
+// Only allow player input during active player turns.
+if (current_turn != "player" || mission_complete || mission_failed)
+{
+    exit;
+}
+
 // Left click: select nearest controllable unit.
 if (mouse_check_button_pressed(mb_left))
 {
@@ -152,12 +158,34 @@ if (mouse_check_button_pressed(mb_right))
 // End player turn.
 if (keyboard_check_pressed(vk_space))
 {
+	
     if (current_turn == "player" && !mission_complete && !mission_failed)
     {
-        if (scr_check_mission_complete())
-        {
-            mission_complete = true;
-        }
+		if (scr_check_mission_complete())
+		{
+		    show_debug_message("Mission complete: " + string(mission_type));
+
+		    mission_index++;
+
+		    if (mission_index >= array_length(mission_list))
+		    {
+		        mission_complete = true;
+		        current_turn = "game_over";
+		        show_debug_message("Campaign complete!");
+		    }
+		    else
+		    {
+		        mission_type = mission_list[mission_index];
+
+		        selected_unit = noone;
+		        reachable_tiles = {};
+		        current_turn = "player";
+
+		        show_debug_message("Next mission: " + string(mission_type));
+		    }
+
+		    exit;
+		}
 
         if (!mission_complete)
         {

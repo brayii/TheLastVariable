@@ -11,7 +11,7 @@ function scr_unit_can_reach(_unit, _target_col, _target_row)
         _target_row
     );
 
-    var terrain_cost = scr_get_move_cost(_unit, _target_col, _target_row);
+    var terrain_cost = scr_get_move_cost(_target_col, _target_row);
 
     return distance * terrain_cost <= move_points;
 }

@@ -51,7 +51,19 @@ mission_failed = false;
 // escort
 // rescue
 // sabotage
-mission_type = "recon";
+// Mission flow for v0.1.
+// Each completed mission advances to the next one.
+mission_index = 0;
+
+mission_list = [
+    "recon",
+    "capture",
+    "sabotage",
+    "escort",
+    "defense"
+];
+
+mission_type = mission_list[mission_index];
 
 // Defense mission progress.
 defense_turns_survived = 0;
