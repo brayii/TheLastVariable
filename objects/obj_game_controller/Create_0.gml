@@ -4,6 +4,15 @@ if (instance_number(obj_game_controller) > 1) {
     exit;
 }
 
+// Terrain objects in rm_battle_test need these globals before their Create Events run.
+scr_terrain_constants();
+
+if (instance_number(obj_game_controller) > 1) {
+    show_debug_message("Duplicate obj_game_controller removed.");
+    instance_destroy();
+    exit;
+}
+
 // This controller owns only high-level game flow.
 // Tactical rules stay inside obj_battle_controller.
 persistent = true;
@@ -23,4 +32,4 @@ global.previous_game_state = GameState.MainMenu;
 
 show_debug_message("Game state initialized: MainMenu");
 
-global.debug_game_flow = true;
+global.debug_game_flow = false;
